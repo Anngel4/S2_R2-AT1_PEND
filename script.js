@@ -1,9 +1,17 @@
-let btnApertar = document.getElementById("btnApertar");
-let mensagem = document.querySelector("#mensagem");
+let nomeItem = document.getElementById("nomeItem");
+let btnAdicionarItem = document.getElementById("btnAdicionarItem");
+let itemArmazenado
 
+let card = document.querySelector(".Lista");
+let novoItem
 
-btnApertar.addEventListener("click", () => {
-        mensagem.innerText = `Texto alterado com JavaScript!`
-        mensagem.className = `text-success fw-bold`
+btnAdicionarItem.addEventListener("click", () => {
+        itemArmazenado = nomeItem.value
+
+        if (itemArmazenado) {
+         novoItem = document.createElement("li");
+         novoItem.innerText = itemArmazenado;
+         card.appendChild(novoItem)
+        }
 
 });

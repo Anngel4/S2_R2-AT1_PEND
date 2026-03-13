@@ -12,16 +12,22 @@
 
 <body class="bg-light">
     <header>
-        <h1 style="color: rgb(39, 94, 28); text-align: center; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; background-color: rgb(203, 234, 190);">Aperte o botão</h1>
+        <h1
+            style="color: rgb(39, 94, 28); text-align: center; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; background-color: rgb(203, 234, 190);">
+            Adicionar itens na Lista</h1>
 
         <main class="container mt-3">
-            <div>
-                <p id="mensagem" class="fw-bold">Clique no botão para mudar este texto.</p>
-            </div>
-            <button id="btnApertar" class="btn btn-success">
-                Aperte Aqui!
-            </button>
+        <!-- Label -->
+        <label for="nomeItem"><br>Nome do Item:</label>
+        <input type="text" name="nomeItem" id="nomeItem" placeholder="Ex: lápis" required>
+        <br>
 
+            <button id="btnAdicionarItem" class="btn btn-success">
+                Adicionar Item
+            </button>
+            <ul class="Lista">
+                
+            </ul>
         </main>
     </header>
 
