@@ -1,15 +1,9 @@
-let nomeCliente = document.getElementById("nomeCliente")
-let btnCadastrar = document.getElementById("btnCadastrar");
+let btnApertar = document.getElementById("btnApertar");
 let mensagem = document.querySelector("#mensagem");
-let nomeArmazenado
 
 
-btnCadastrar.addEventListener("click", () => {
-    nomeArmazenado = nomeCliente.value
-    
-
-    if (nomeArmazenado) {
-        mensagem.innerText = `Seja bem vinda(o), ${nomeArmazenado}!!`
+btnApertar.addEventListener("click", () => {
+        mensagem.innerText = `Texto alterado com JavaScript!`
         mensagem.className = `text-success fw-bold`
-    } 
+
 });
