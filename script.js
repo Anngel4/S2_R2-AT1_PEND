@@ -2,7 +2,7 @@ let inputTarefa = document.getElementById("inputTarefa")
 let btnAdicionar = document.getElementById("btnAdicionar");
 let mensagem = document.querySelector("#mensagem");
 let itemArmazenado;
-let novoItem;
+
 
 let card = document.querySelector("#listaTarefas");
 
@@ -20,6 +20,7 @@ btnAdicionar.addEventListener("click", () => {
         }
 
         if (itemArmazenado) {
+                let novoItem;
                 //bootstrap verde em sucesso
                 mensagem.className = "alert alert-success"
                 mensagem.innerText = "Adicionado com sucesso!";
@@ -27,6 +28,19 @@ btnAdicionar.addEventListener("click", () => {
                 novoItem.innerText = itemArmazenado;
                 card.appendChild(novoItem)
                 inputTarefa.value = ""
+
+                //Adicionando o botão REMOVER
+                let novoBtn = document.createElement("button");
+                novoBtn.className = "btn btn-danger float-end";
+
+                novoBtn.textContent = "Remover";
+                novoItem.appendChild(novoBtn)
+
+                novoBtn.addEventListener("click", () =>[
+                        novoItem.remove(novoItem)
+                ])
+                
+
         }
 
 });
